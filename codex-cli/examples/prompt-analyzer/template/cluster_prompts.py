@@ -515,8 +515,6 @@ def main() -> None:  # noqa: D401
         # Silhouette score (again) – not super efficient but okay.
         from sklearn.metrics import silhouette_score  # type: ignore
 
-import utils.transport
-import utils.session
         outputs["silhouette"] = silhouette_score(mat, labels)
 
         distances = kmeans.transform(mat)
